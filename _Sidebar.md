@@ -1,7 +1,7 @@
 # Contents
 
 - [Home](Home)
-- [Text and photo digitization]([Text and photo digitization](https://github.com/marynacher/uaa/wiki/Text-and-photo-digitization))
-- [Audiovisual digitization](Audiovisual digitization)
+- ([Text and photo digitization](https://github.com/marynacher/uaa/wiki/Text-and-photo-digitization))
+- ([Audiovisual digitization](https://github.com/marynacher/uaa/wiki/audiovisual-digitization))
 - [Acquiring born-digital records](Acquiring born-digital records)
 
