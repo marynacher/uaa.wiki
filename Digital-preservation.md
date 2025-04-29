@@ -1,0 +1,3 @@
+* [What is Permafrost? (slides)](https://drive.google.com/file/d/1r2lQaz7zVQWu8jpbJK048EU3XIMVGHC5/view?usp=sharing)
+* [Records on legacy electronic media preservation workflow (DRAFT)](https://docs.google.com/document/d/1gs88GXRPCtZUQrRhGfGBKts9Rwj6vK0zWViJnOdukYM/edit?tab=t.0)
+* [Digitized AV preservation workflow](https://docs.google.com/document/d/15vQTGW4BNDT0q895C42dYG7Fj7FWv8AyzyggLyIHmOc/edit?tab=t.0#heading=h.nxmngfcbuvsm)
