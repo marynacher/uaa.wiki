@@ -1,3 +1,3 @@
 # Welcome to the UAA documentation wiki!
 
-This wiki provides guidance and documentation for a variety of workflows used in the UAA operations. See **Contents **on the right for specific documents.
+This wiki provides guidance and documentation for a variety of workflows used in the UAA operations. See **Contents** on the right for specific documents.
