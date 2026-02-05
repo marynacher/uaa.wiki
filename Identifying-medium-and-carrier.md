@@ -7,3 +7,6 @@ The Preservation Self-Assessment Program (PSAP) is a free online tool that helps
 
 ## [Museum of Obsolete Media](https://obsoletemedia.org/)
 A unique online museum of physical media formats showcasing developments in [audio](https://obsoletemedia.org/audio/), [video](https://obsoletemedia.org/video/), [film](https://obsoletemedia.org/film/) and [data](https://obsoletemedia.org/data/) storage.
+
+## [Know Your Digital Storage Media](https://lib.utsa.edu/knowyourmedia/index.html)
+A guide to the most common digital storage media found in archives.
