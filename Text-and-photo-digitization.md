@@ -3,3 +3,4 @@
 * [Most recent digitized and uploaded to IA items](https://archive.org/details/university_of_alberta_libraries?tab=collection&sort=-addeddate)
 * [Creating access copies from preservation master images](https://docs.google.com/document/d/19HGa5enUCKLVLBwmtOBgjrV0dN5aMqqGRjpVcy5jxjE/edit?tab=t.0)
 * [Stitching oversized images in Photoshop](https://docs.google.com/document/d/1Sq-dooIicHn4eX2tsk0I1qecTJe168N0xDFAmyFDO_U/edit#heading=h.guoef5wrqd4g)
+* [Creating QR Codes for resources on IA](https://docs.google.com/document/d/1CIFPH0oJTwoC_ZLF9T-LWptaJFyZ2HQljooWyHdWmMo/edit?tab=t.0#heading=h.6tey6ej7c136)
